@@ -2,7 +2,7 @@
 
 ## Features
 
-- Detects up to two gestures from either one of or both your hands in real time using Mediapipe and a trained PyTorch MLP model. ([Andrew's Hand Gesture Classifier]<https://github.com/martinezjandrew/hand-gesture-classifier>)
+- Detects up to two gestures from either one of or both your hands in real time using Mediapipe and a trained PyTorch MLP model. ([Andrew's Hand Gesture Classifier](https://github.com/martinezjandrew/hand-gesture-classifier))
 - Supports combined gestures (e.g. `fist+peace`) as unique keybinds.
 - Configurable keybinds via TOML in accordance to the `Keyboard` Python package.
 - Trigger-once logic with inactivity timeout to avoid repeated inputs.
